@@ -1,4 +1,4 @@
-This page documents how to set up the web interface as well as the main purpose of it's parts.
+This page documents how to set up the web interface as well as the main purpose of its parts.
 
 # Setup
 ## Requirements
@@ -7,7 +7,16 @@ To run the web map, you will need to have a python development environment set u
 If you need assistance doing this, there are a few different guides [here](https://docs.python.org/3/using/index.html)
 
 ## Packages to include
+You will need to install two packages into your python environment if you have not already in order to run the web map. These packages are: <br />
+- Flask <br />
+- requests <br />
 
+Installing these packages should be as simple as running both of these prompts in your python terminal <br />
+`pip install Flask` <br />
+and <br />
+`pip install requests` <br />
+
+If you are not sure if you have pip available to you, you can check about guidelines to installing packages onto python [here](https://packaging.python.org/en/latest/tutorials/installing-packages/)
 
 # Front end
 The front end of the web map is a webpage built to make the toolboxes built for this project readily available online.
