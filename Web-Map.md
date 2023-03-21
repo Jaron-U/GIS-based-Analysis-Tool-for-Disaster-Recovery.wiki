@@ -30,7 +30,7 @@ The front end of the web map is a webpage built to make the toolboxes built for 
 
 It features a large map on the right, and on the left a series of options to select the toolbox to use, location information, and extra hazard information to include when calculating routes.
 
-![image](https://user-images.githubusercontent.com/35312864/226749326-82e2ce03-cada-46a0-9e11-1d74cd9c2c8e.png)
+![image](https://user-images.githubusercontent.com/35312864/226761720-e843db3f-48f2-48fa-8a72-6f6cb7f071b7.png)
 
 ## Leaflet
 The map shown on the webpage is displayed with leaflet, a flexible API that is built (in this case) to be able to overlay points and custom JSON data onto the world map.
