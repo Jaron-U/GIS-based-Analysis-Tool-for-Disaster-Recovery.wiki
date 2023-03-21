@@ -18,6 +18,13 @@ and <br />
 
 If you are not sure if you have pip available to you, you can check about guidelines to installing packages onto python [here](https://packaging.python.org/en/latest/tutorials/installing-packages/)
 
+## Running the flask server
+In order to run the flask server, you can simply use the command `flask run` in your python terminal.
+
+## Extra Documentation
+Flask docs: https://flask.palletsprojects.com/en/2.2.x/ <br />
+Leaflet docs: https://leafletjs.com/reference.html
+
 # Front end
 The front end of the web map is a webpage built to make the toolboxes built for this project readily available online.
 
