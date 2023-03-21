@@ -16,10 +16,10 @@ Installing these packages should be as simple as running both of these prompts i
 and <br />
 `pip install requests` <br />
 
-If you are not sure if you have pip available to you, you can check about guidelines to installing packages onto python [here](https://packaging.python.org/en/latest/tutorials/installing-packages/)
+If you are not sure if you have pip available to you, or you are not sure how to install packages in general, you can check about guidelines to installing packages onto python [here](https://packaging.python.org/en/latest/tutorials/installing-packages/)
 
 ## Running the flask server
-In order to run the flask server, you can simply use the command `flask run` in your python terminal.
+In order to run the flask server, you can simply use the command `flask run` in your project directory.
 
 ## Extra Documentation
 Flask docs: https://flask.palletsprojects.com/en/2.2.x/ <br />
