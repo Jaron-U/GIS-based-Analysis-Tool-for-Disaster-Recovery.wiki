@@ -36,6 +36,7 @@ The name of the layer that the result from the toolbox run will be written to.
 
 ##View Details
 When the tool is running, click on View Details to view the tool's progress and use this to debug if needed.
+[image](https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/7.png)
 <kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/7.png" width="200"></kbd>
 
 # Result
