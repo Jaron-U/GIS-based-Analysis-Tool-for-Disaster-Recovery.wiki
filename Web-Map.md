@@ -49,7 +49,7 @@ The documentation for Leaflet can be found [here](https://leafletjs.com/referenc
 ## Structure
 This is the System Topology of this App:
 
-![image](./static/images/toplogy.png) 
+![image](https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/backend/static/images/toplogy.png) 
 
 Backend acts as a relay station to send the content from Toolbox and ORS to the front-end. It also takes user input and sends it to Toolbox and ORS to get the information the user needs.
 
