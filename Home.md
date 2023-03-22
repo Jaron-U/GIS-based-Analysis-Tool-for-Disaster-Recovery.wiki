@@ -1,4 +1,7 @@
 Welcome to the GIS-based-Analysis-Tool-for-Disaster-Recovery wiki!
+# Purpose of the project
+The deliverable is a suite of ArCGIS toolkits that enable specialized operations upon multiple heterogenous datasets. The datasets are already collected, and the team will focus on user interfaces to enable users to perform basic geospatial operations upon. A particular focus will also be on developing novel user interaction capabilities by providing users the ability to interact with the data using tangible interfaces such as AR markers and augmented reality sandboxes.
+
 # Who Is a Part of This Project?
 The following individuals are currently involved in this project:
 
