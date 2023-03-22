@@ -35,8 +35,7 @@ The map that the script will use and refer to throughout the duration of the scr
 The name of the layer that the result from the toolbox run will be written to.
 
 
-
 # Result
 
-To get the result on the map, after running the toolbox, check the new layer that we just created.
+To get the result on the map, after running the toolbox, check the new layer that we just created, in this case, check "demo".
 <kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/6.png" width="200"></kbd>
