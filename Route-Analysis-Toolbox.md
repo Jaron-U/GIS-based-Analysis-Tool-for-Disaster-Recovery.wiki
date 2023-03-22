@@ -11,7 +11,7 @@ Then, navigate to the RouteAPI Python Toolbox to access the Closest Facilities T
 
 # Running the toolbox
 
-The script requires five parameters, the first two being most crucial in terms of desired output and accuracy.             
+The script requires five parameters, with the first and third being the most crucial for achieving the desired output and accuracy.             
 <kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/5.png" width="200"></kbd>
 
 ## Incidents
@@ -26,7 +26,7 @@ A feature layer is a layer containing a grouping of similar features and their a
 <kbd><img src="https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/leechans/images/4.JPG" width="500"></kbd>
 
 ## Filter
-While filter is depending on incidents, it can query the incidents when incidents' data are from some feature layers
+While filter is depending on incidents, it can query those incidents based on the attributes of the data.
 
 ## Map
 The map that the script will use and refer to throughout the duration of the script run. Usually this will just be the current map.
@@ -34,3 +34,6 @@ The map that the script will use and refer to throughout the duration of the scr
 ## Output Layer Name
 The name of the layer that the result from the toolbox run will be written to.
 
+# Result
+To get the result on the map, after running the toolbox, check the new layer that we just created.
+<kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/6.png" width="200"></kbd>
