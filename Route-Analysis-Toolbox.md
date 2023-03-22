@@ -36,9 +36,9 @@ The name of the layer that the result from the toolbox run will be written to.
 
 ##View Details
 When the tool is running, click on View Details to view the tool's progress and use this to debug if needed.
-<kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/7.png" width="200"></kbd>
+<kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/7.png" width="250"></kbd>
 
 # Result
 
 To get the result on the map, after running the toolbox, check the new layer that we just created, in this case, check "demo".
-<kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/6.png" width="200"></kbd>
+<kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/6.png" width="250"></kbd>
