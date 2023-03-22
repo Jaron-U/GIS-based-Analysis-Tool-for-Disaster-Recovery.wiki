@@ -8,7 +8,7 @@ Then, navigate to the RouteAPI Python Toolbox to access the Closest Facilities T
 
 <kbd><img src="https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/leechans/images/2.JPG" width="500"></kbd>
 
-
+API Documentation: [Closest facility routing API](https://developers.arcgis.com/documentation/mapping-apis-and-services/routing/closest-facility-routing/)
 # Running the toolbox
 
 The script requires five parameters, with the first and third being the most crucial for achieving the desired output and accuracy.             
@@ -34,6 +34,9 @@ The map that the script will use and refer to throughout the duration of the scr
 ## Output Layer Name
 The name of the layer that the result from the toolbox run will be written to.
 
+##View Details
+When the tool is running, click on View Details to view the tool's progress and use this to debug if needed.
+<kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/7.png" width="200"></kbd>
 
 # Result
 
