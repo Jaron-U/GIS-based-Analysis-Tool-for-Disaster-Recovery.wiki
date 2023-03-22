@@ -11,8 +11,8 @@ Then, navigate to the RouteAPI Python Toolbox to access the Closest Facilities T
 
 # Running the toolbox
 
-The script requires five parameters, the first two being most crucial in terms of desired output and accuracy.
-<kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/5.png" width="300"></kbd>
+The script requires five parameters, the first two being most crucial in terms of desired output and accuracy.             
+<kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/5.png" width="200"></kbd>
 
 ## Incidents
 Refers to the starting points on the map when looking for closest facilities to route to.
