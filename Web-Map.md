@@ -10,7 +10,7 @@ $ pip install -r requirements.txt
 
 If you need assistance doing this, there are a few different guides [here](https://docs.python.org/3/using/index.html)
 
-## Packages to include
+## Packages to include (optional)
 You will need to install two packages into your python environment if you have not already in order to run the web map. These packages are: <br />
 - Flask <br />
 - requests <br />
