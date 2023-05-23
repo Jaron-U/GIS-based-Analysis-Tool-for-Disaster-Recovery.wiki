@@ -2,7 +2,7 @@
 
 
 
-The Direct Hazard Route Toolbox is one of the python toolboxes interfaces we developed to use the Open Routing Service routing capabilities in ArcGIS Pro.  This page provides an overview on the usage of the toolbox.  For setting up an Open Routing Service instance see the API Setup page on our wiki (TODO).
+The Direct Hazard Route Toolbox is one of the python toolboxes interfaces we developed to use the Open Routing Service routing capabilities in ArcGIS Pro.  This page provides an overview on the usage of the toolbox.  For setting up an Open Routing Service instance see the guide page on our wiki.
 
 ## Setup:
 To use the toolbox in your ArcGIS Pro project you'll need to add the python toolbox in your ArcGIS Pro project:
