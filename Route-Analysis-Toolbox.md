@@ -17,6 +17,8 @@ The script requires five parameters, with the first and third being the most cru
 ## Incidents
 Refers to the starting points on the map when looking for closest facilities to route to.
 
+#2## Filter
+While filter is depending on incidents, it can query those incidents based on the attributes of the data.
 ## Facilities
 Refers to the list of destinations that the route will consider as a potential 'closest' facility from the given incidents.
 
@@ -25,8 +27,7 @@ A feature layer is a layer containing a grouping of similar features and their a
 
 <kbd><img src="https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/leechans/images/4.JPG" width="500"></kbd>
 
-## Filter
-While filter is depending on incidents, it can query those incidents based on the attributes of the data.
+
 
 ## Map
 The map that the script will use and refer to throughout the duration of the script run. Usually this will just be the current map.
