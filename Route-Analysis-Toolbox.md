@@ -14,12 +14,12 @@ API Documentation: [Closest facility routing API](https://developers.arcgis.com/
 The script requires five parameters, with the first and third being the most crucial for achieving the desired output and accuracy.             
 <kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/5.png" width="200"></kbd>
 
-## Incidents
+## No.1 Incidents
 Refers to the starting points on the map when looking for closest facilities to route to.
 
-#2## Filter
+## No.2 Filter
 While filter is depending on incidents, it can query those incidents based on the attributes of the data.
-## Facilities
+## No.3 Facilities
 Refers to the list of destinations that the route will consider as a potential 'closest' facility from the given incidents.
 
 Both of the above parameters are in the forms of feature layers. What are feature layers?
@@ -29,17 +29,19 @@ A feature layer is a layer containing a grouping of similar features and their a
 
 
 
-## Map
+## No.4 Map
 The map that the script will use and refer to throughout the duration of the script run. Usually this will just be the current map.
 
-## Output Layer Name
+## No.5 Output Layer Name
 The name of the layer that the result from the toolbox run will be written to.
 
-##View Details
+# Result
+
+## View Details
 When the tool is running, click on View Details to view the tool's progress and use this to debug if needed.
 <kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/7.png" width="250"></kbd>
 
-# Result
+
 
 To get the result on the map, after running the toolbox, check the new layer that we just created, in this case, check "demo".
 <kbd> <img src= "https://github.com/Jaron-U/GIS-based-Analysis-Tool-for-Disaster-Recovery/blob/main/pictures/6.png" width="250"></kbd>
